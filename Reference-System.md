@@ -4,7 +4,7 @@ The original system can be seen [here](http://docs.donkeycar.com/guide/build_har
 Documentation on the mechanical system can be found [here](https://github.com/kittcar/kitt_mechanical/wiki/Reference-System).
 
 Modifications to the original electrical design were done to accommodate the new chassis.
-The original magnet chassis allowed the pwm controller to plug into the car's electrical system for control.
+The original magnet chassis allowed the pwm controller to plug into the car`s electrical system for control.
 With the ruckus, the rc, voltage regulation, and motor controller were integrated. This did not allow interface to the pwm controller. The original ruckus controller was removed and a voltage regulator and motor controller were added.
 
 # Components
