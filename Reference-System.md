@@ -17,7 +17,7 @@ With the ruckus, the rc, voltage regulation, and motor controller were integrate
 - [3S 5.2 Ah Lipo Battery](https://hobbyking.com/en_us/multistar-high-capacity-3s-5200mah-multi-rotor-lipo-pack.html)
 
 # Block Diagram
-![electrical block diagram](https://s3-us-west-1.amazonaws.com/kittcar-public-general-assets/electrical_diagram_14APR18.png)
+![electrical block diagram](images/electrical_diagram_14APR18.png)
 
 Battery connects to regulator and motor driver.  
 The camera connects through mipi to the raspberry pi.  
