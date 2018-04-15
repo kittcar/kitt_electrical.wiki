@@ -27,6 +27,7 @@ PWM controller provides 5v power to steering servo. It commands steering angle u
 PWM controller commands vehicle throttle by communicating to the motor controller using [duty cycle style pwm](https://en.wikipedia.org/wiki/Duty_cycle). Motor direction is permanently set by connecting direction io to 5v and gnd.  
 
 # Reference Images
+<img src="https://s3-us-west-1.amazonaws.com/kittcar-public-general-assets/sidebyside.jpg" width="100" />
 ![components](https://s3-us-west-1.amazonaws.com/kittcar-public-general-assets/sidebyside.jpg)
 The major components. Battery is missing.
 
