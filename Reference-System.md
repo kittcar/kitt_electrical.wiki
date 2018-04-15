@@ -26,4 +26,12 @@ Raspberry pi connects to pwm controller via i2c.
 PWM controller provides 5v power to steering servo. It commands steering angle using [rc style pwm signal](https://en.wikipedia.org/wiki/Servo_control).  
 PWM controller commands vehicle throttle by communicating to the motor controller using [duty cycle style pwm](https://en.wikipedia.org/wiki/Duty_cycle). Motor direction is permanently set by connecting direction io to 5v and gnd.  
 
+# Reference Images
+![components](https://s3-us-west-1.amazonaws.com/kittcar-public-general-assets/sidebyside.jpg)
+The major components. Battery is missing.
 
+![camera and connector](https://s3-us-west-1.amazonaws.com/kittcar-public-general-assets/camera_pi.jpg)
+Camera connected to raspberry pi 3. Camera connector on the pi3 in in the front, not the back.
+
+![main electrical closeup](https://s3-us-west-1.amazonaws.com/kittcar-public-general-assets/top.jpg)
+Close up of some of the wiring.
