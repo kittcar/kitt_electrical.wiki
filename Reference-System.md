@@ -19,4 +19,6 @@ With the ruckus, the rc, voltage regulation, and motor controller were integrate
 # Block Diagram
 ![electrical block diagram](https://s3-us-west-1.amazonaws.com/kittcar-public-general-assets/electrical_diagram_14APR18.png)
 
-The 
+The camera connects through mipi to the raspberry pi
+The regulator produces 5v for use by the raspberry pi and the pwm controller.
+
