@@ -29,15 +29,15 @@ PWM controller commands vehicle throttle by communicating to the motor controlle
 # Reference Images
 <a href="images/components_sidebyside.jpg">
 <img src="images/components_sidebyside.jpg" width="300"/>
-</a>
+</a>  
 The major components. Battery is missing.
 
 <a href="images/camera_pi.jpg">
 <img src="images/camera_pi.jpg" width="300"/>
-</a>
+</a>  
 Camera connected to raspberry pi 3. Camera connector on the pi3 in in the front, not the back.
 
 <a href="images/components_closeup.jpg">
 <img src="images/components_closeup.jpg" width="300"/>
-</a>
+</a>  
 Close up of some of the wiring.
