@@ -19,11 +19,11 @@ With the ruckus, the rc, voltage regulation, and motor controller were integrate
 # Block Diagram
 ![electrical block diagram](https://s3-us-west-1.amazonaws.com/kittcar-public-general-assets/electrical_diagram_14APR18.png)
 
-Battery connects to regulator and motor driver.
+Battery connects to regulator and motor driver.  
 The camera connects through mipi to the raspberry pi.  
 The regulator produces 5v for use by the raspberry pi and the pwm controller.  
-Raspberry pi connects to pwm controller via i2c.
-PWM controller provides 5v power to steering servo. It commands steering angle using [rc style pwm signal](https://en.wikipedia.org/wiki/Servo_control).
-PWM controller commands vehicle throttle by communicating to the motor controller using [duty cycle style pwm](https://en.wikipedia.org/wiki/Duty_cycle). Motor direction is permanently set by connecting direction io to 5v and gnd.
+Raspberry pi connects to pwm controller via i2c.  
+PWM controller provides 5v power to steering servo. It commands steering angle using [rc style pwm signal](https://en.wikipedia.org/wiki/Servo_control).  
+PWM controller commands vehicle throttle by communicating to the motor controller using [duty cycle style pwm](https://en.wikipedia.org/wiki/Duty_cycle). Motor direction is permanently set by connecting direction io to 5v and gnd.  
 
 
