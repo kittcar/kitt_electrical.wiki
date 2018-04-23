@@ -44,3 +44,5 @@ Camera connected to raspberry pi 3. Camera connector on the pi3 in in the front,
 </a>  
 
 Close up of some of the wiring.
+
+Ruckus throttle motor seems to consume between 2A and 3A at 10V to 12V.
